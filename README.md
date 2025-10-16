@@ -1,1 +1,1 @@
-# hh_data_EDA_2
+# <center> Проект: Анализ резюме из HeadHunter 
